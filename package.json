@@ -1,0 +1,19 @@
+{
+  "name": "mcp-cdp-browser",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js MCP server for headless Chromium control with live CDP Screencast SSE streaming and interactive web view.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "mcp-cdp-browser": "./src/mcp-server.mjs",
+    "mcp-cdp-web": "./src/web-server.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/mcp-server.mjs",
+    "web": "node ./src/web-server.mjs",
+    "test": "node --test ./test/smoke.test.mjs"
+  }
+}
